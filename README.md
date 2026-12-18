@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Arduino Car Remote
 
 An Android Bluetooth Classic remote for an Arduino Uno RC car using an HC-05/HC-06, an L298N motor driver, and a steering servo. The app includes a safe hold-to-drive controller, steering, lights, a buzzer, and the matching Uno pinout.
@@ -52,3 +53,6 @@ Commands are ASCII characters terminated by a newline:
 | `H` / `h` | Buzzer on / off |
 
 While a drive or beep button is held, the app sends heartbeats. The Arduino sketch stops the drive motors if movement heartbeats stop and turns the buzzer off if its heartbeat stops, including when Bluetooth is lost.
+=======
+# IOT_IT3R1
+>>>>>>> c0f73fca7abe166032116f042affc5c7b127afef
